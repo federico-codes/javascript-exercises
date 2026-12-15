@@ -4,7 +4,7 @@ function addNumbers() {
 
   let result;
 
-  result = "a" + "b"; // <------ EDIT THIS LINE
+  result = a + b; // <------ EDIT THIS LINE - Solved by removing "" from a and b variables since it was passing string not variable value
 
   return result;
 }
